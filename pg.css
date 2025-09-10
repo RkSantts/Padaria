@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+
+#nav{
+    position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000; 
+        background-color: transparent;
+        font-family: "Epunda Slab", serif;
+}
+
+#logo{
+
+  width: 30px;
+  color: white !important;
+}
+
+#imgBanner{
+    height: 100vh;
+}
+
+.home {
+     background: orange;
+      color: white !important;
+      padding: 1px 10px;
+      border: none;
+      margin: 6px;
+      border-radius: 3.5px;
+      cursor: pointer;
+}
+
+.home:hover {
+      background: darkorange;
+    }
+
+.text{
+    color: white;
+}
+
+.icons{
+    color: white;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 12px;      
+    height: 12px;     
+    border-radius: 50%; 
+    background-color: rgba(255, 255, 255, 0); 
+    border: 1px solid #ffffff;
+    margin:5px;   
+    box-sizing: border-box;
+}
+
+.carousel-indicators .active {
+    background-color: #ffffff;
+    border:none;
+}
+
+.modal-content {
+  color: #ffffff;
+  border-radius: 15px;
+  background-color: orange;
+}
+.modal-body input {
+  font-size: 1.1rem;
+  padding: 10px;
+}
+
+.btn-primary {
+  background-color: #000000 !important; 
+  border-color: black !important;
+}
+
+h4{
+  font-size: 30px;
+  font-family: "Epunda Slab", serif;
+}
+
+h1{
+  font-size: 63px;
+  font-family: "Epunda Slab", serif;
+}
+
+p{
+  margin-top: 12px;
+    font-family: "Epunda Slab", serif;
+}
+
+.b1{
+  margin-top: 20px;
+  background-color: orange;
+}
+
+.b2{
+  margin-top: 20px;
+}
